@@ -1,0 +1,44 @@
+body {
+    background: radial-gradient(circle, #000 40%, #200);
+    color: #ff4444;
+    font-family: 'Courier New', monospace;
+    height: 100vh;
+}
+
+.container {
+    width: 350px;
+    margin: 10% auto;
+    padding: 25px;
+    border: 2px solid #ff0000;
+    box-shadow: 0 0 40px red;
+    background: #050000;
+}
+
+input, textarea, select {
+    width: 100%;
+    background: black;
+    border: 1px solid red;
+    color: #ff5555;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+button {
+    width: 100%;
+    background: darkred;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: black;
+    box-shadow: 0 0 20px red;
+}
+
+a {
+    color: #ff7777;
+    text-decoration: none;
+}
